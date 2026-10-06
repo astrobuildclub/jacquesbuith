@@ -15,7 +15,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `styled-components` staat op 6.5.3, buiten de PostCSS-advisory.
 - Geneste `postcss` is via een override vastgezet op 8.5.29.
 - `astro-icon` staat op 1.2.0.
-- `@sanity/astro` staat op 3.5.1 en `@sanity/client` op 7.27.0. De integratie zelf is niet meer kwetsbaar; overgebleven meldingen komen uit Astro en Sanity.
+- `@sanity/client` staat op 7.27.0. `@sanity/astro` blijft op 3.2.10: 3.5.1 trekt `@sanity/visual-editing` 5 binnen, en die eist React 19.2 terwijl de site op React 18 draait. De overgebleven melding op de integratie verdwijnt pas met die React-upgrade.
 - `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk.
 
 ## [2026-10-06] (PR #5)
