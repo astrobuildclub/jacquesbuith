@@ -15,7 +15,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `styled-components` staat op 6.5.3, buiten de PostCSS-advisory.
 - Geneste `postcss` is via een override vastgezet op 8.5.29.
 - `astro-icon` staat op 1.2.0.
-- `@sanity/client` staat op 7.27.0. `@sanity/astro` blijft op 3.2.10: 3.5.1 trekt `@sanity/visual-editing` 5 binnen, en die eist React 19.2 terwijl de site op React 18 draait. De overgebleven melding op de integratie verdwijnt pas met die React-upgrade.
+- `@sanity/client` staat op 7.27.0 en `@sanity/astro` op 3.5.1. Visual Editing 5 hoort bij die integratie en eist React 19.2, dus React en de types zijn meegegaan.
+- Astro staat op 7.3.6, met `@astrojs/netlify` 8.2.7, `@astrojs/react` 7.0.1 en Vite 8.3.3. De criticals in Astro (waaronder de image-optimization-RCE) zijn pas gedicht vanaf 7.2.8. Node-minimum is 22.12.
+- `getStaticPaths` op `/post/[slug]` is weg. Astro 7 negeert die functie zolang de pagina niet prerendered, en prerender staat uit voor Visual Editing. De post wordt per request opgehaald.
 - `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk.
 
 ## [2026-10-06] (PR #5)

@@ -2,25 +2,15 @@
 import Layout from "../../layouts/Layout.astro";
 import RelatedPosts from "../../components/RelatedPosts.astro";
 
-import type { InferGetStaticParamsType } from "astro";
 import { PortableText } from "astro-portabletext";
 import SanityImage from "../../components/SanityImage.astro";
 import { formatDate } from "../../utils";
-import { getPost, getPosts } from "../../utils/sanity";
+import { getPost } from "../../utils/sanity";
 
-// Prerendering disabled for Visual Editing support
-// export const prerender = true;
-
-type Params = InferGetStaticParamsType<typeof getStaticPaths>;
-const { slug } = Astro.params as Params;
-
-export async function getStaticPaths() {
-  // For static paths, always use published content only (no request/cookies)
-  // This ensures drafts are not included in static generation
-  const posts = await getPosts();
-  return posts.map((post) => ({
-    params: { slug: post.slug.current },
-  }));
+// Server-rendered, zodat Visual Editing drafts per request kan laden.
+const slug = Astro.params.slug;
+if (!slug) {
+  return new Response("Not found", { status: 404 });
 }
 
 function extractDomain(url: string) {

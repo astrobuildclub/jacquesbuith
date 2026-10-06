@@ -5,7 +5,7 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
 - Klant: Jacques Buith · Bedrijf: All This · SLA: TODO
-- Stack: Astro 5, Sanity 4 (Studio op `/admin`), Netlify SSR, Node 22 (zie `.nvmrc`)
+- Stack: Astro 7, Sanity 4 (Studio op `/admin`), React 19, Netlify SSR, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
 - Werk nooit direct op `main`. Branch → PR → deploy preview → merge.
