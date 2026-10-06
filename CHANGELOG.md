@@ -18,6 +18,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `@sanity/client` staat op 7.27.0 en `@sanity/astro` op 3.5.1. Visual Editing 5 hoort bij die integratie en eist React 19.2, dus React en de types zijn meegegaan.
 - Astro staat op 7.3.6, met `@astrojs/netlify` 8.2.7, `@astrojs/react` 7.0.1 en Vite 8.3.3. De criticals in Astro (waaronder de image-optimization-RCE) zijn pas gedicht vanaf 7.2.8. Node-minimum is 22.12.
 - `getStaticPaths` op `/post/[slug]` is weg. Astro 7 negeert die functie zolang de pagina niet prerendered, en prerender staat uit voor Visual Editing. De post wordt per request opgehaald.
+- Sanity staat op 6.18.0, met vision, groq, types en icons op dezelfde lijn, en `@sanity/preview-url-secret` op 4.1.5. `@sanity/ui` 4.3.3 staat zelf in de dependencies, zodat de Studio die versie krijgt en Visual Editing zijn eigen UI 3 houdt. Ongebruikte `sanity-plugin-iframe-pane` is weg. Iconen komen uit hun eigen subpath (`@sanity/icons/Cog` en zo), omdat v5 ze niet meer uit de root exporteert.
 - `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk.
 
 ## [2026-10-06] (PR #5)
