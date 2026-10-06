@@ -81,7 +81,6 @@ sanity.config.ts     Studio-config (structure, vision, presentation)
 
 - `og:url` valt terug op `https://mier.as/…` omdat `site` niet in `astro.config.mjs` staat.
 - Zonder `SANITY_API_READ_TOKEN` op Netlify werkt Visual Editing niet.
-- `@astrojs/vercel` staat nog in de dependencies maar wordt niet gebruikt.
 
 ---
 

@@ -7,6 +7,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Verwijderd
+- Ongebruikte dependencies `@astrojs/vercel` en `astro-sanity-picture`.
+
 ## [2026-10-06] (PR #4)
 
 ### Gewijzigd
