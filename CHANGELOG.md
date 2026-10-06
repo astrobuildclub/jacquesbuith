@@ -12,6 +12,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ### Beveiliging
 - `nanoid` staat op 5.1.16. Geneste v3-kopieën zijn via een override vastgezet op 3.3.20.
+- `styled-components` staat op 6.5.3, buiten de PostCSS-advisory.
 
 ## [2026-10-06] (PR #5)
 
