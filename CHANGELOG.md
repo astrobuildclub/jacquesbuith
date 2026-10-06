@@ -10,6 +10,15 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 ### Verwijderd
 - Ongebruikte dependencies `@astrojs/vercel` en `astro-sanity-picture`.
 
+## [2026-10-06] (PR #5)
+
+### Beveiliging
+- De preview-cookie is nu ondertekend (HMAC met `SANITY_API_READ_TOKEN`) en verloopt na 12 uur. Voorheen kon iedereen met een zelfgezette cookie `sanity-preview=true` en de header `Sec-Fetch-Dest: iframe` drafts opvragen.
+- Responses aan requests met een geldige preview-cookie krijgen `Cache-Control: private, no-store` en `Vary: Cookie, Sec-Fetch-Dest`.
+
+### Opgelost
+- Navigeren in de Presentation tool brak Visual Editing: de page transitions (`ClientRouter`) halen pagina's op via `fetch`, zonder `Sec-Fetch-Dest: iframe`. In de preview wordt elke klik nu een volledige page load; voor bezoekers blijven de transitions gelijk.
+
 ## [2026-10-06] (PR #4)
 
 ### Gewijzigd
