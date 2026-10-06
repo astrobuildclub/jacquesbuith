@@ -15,6 +15,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `styled-components` staat op 6.5.3, buiten de PostCSS-advisory.
 - Geneste `postcss` is via een override vastgezet op 8.5.29.
 - `astro-icon` staat op 1.2.0.
+- `@sanity/astro` staat op 3.5.1 en `@sanity/client` op 7.27.0. De integratie zelf is niet meer kwetsbaar; overgebleven meldingen komen uit Astro en Sanity.
 
 ## [2026-10-06] (PR #5)
 
