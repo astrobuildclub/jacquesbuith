@@ -23,7 +23,7 @@
     "@types/react": "^18.3.11",
     "@types/react-dom": "^18.3.1",
     "astro": "^5.16.2",
-    "astro-icon": "^1.1.5",
+    "astro-icon": "^1.2.0",
     "astro-portabletext": "0.10.0",
     "autoprefixer": "^10.4.22",
     "debug": "^4.4.3",
