@@ -25,6 +25,10 @@ import { presentationTool } from 'sanity/presentation'
 import { schemaTypes } from "./schema";
 import { resolve } from "./src/utils/resolve";
 import { CogIcon } from "@sanity/icons";
+// Tabblad Handleiding (_standards/SANITY.md §7): eerst de tekst voor deze site, dan de algemene uitleg.
+import { handleiding } from "./src/lib/sanity/handleiding/handleiding";
+import algemeen from "./src/lib/sanity/handleiding/algemeen.md?raw";
+import site from "./docs/handleiding.md?raw";
 // Define the actions that should be available for singleton documents
 const singletonActions = new Set(["publish", "discardChanges", "restore"])
 
@@ -61,6 +65,7 @@ export default defineConfig({
             
           ]),
     }),
+    handleiding({ inhoud: [site, algemeen] }),
     visionTool(),
     presentationTool({
       resolve,
