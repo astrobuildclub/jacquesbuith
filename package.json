@@ -32,6 +32,7 @@
     "debug": "^4.4.3",
     "get-video-id": "^4.1.7",
     "groq": "^4.19.0",
+    "marked": "^18.4.0",
     "nanoid": "^5.1.6",
     "prettier-plugin-astro": "^0.14.1",
     "react": "^18.3.1",
