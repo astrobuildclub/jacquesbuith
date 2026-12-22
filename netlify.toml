@@ -1,4 +1,7 @@
 [build]
+  # npm ci in plaats van de standaard npm install op een oude cache: anders kan de functie
+  # andere versies bevatten dan de lockfile (react en react-dom liepen zo uiteen, 502).
+  command = "npm ci && npm run build"
   # exit 0 = build overslaan: alleen .md in de root, .github/ of .vscode/ gewijzigd
   # Andere .md wel bouwen: docs/handleiding.md en algemeen.md staan in de Studio.
   # Beide vergelijkingen zijn nodig, zie _standards/DEPLOY.md → Builds overslaan.

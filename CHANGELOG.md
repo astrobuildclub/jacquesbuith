@@ -12,6 +12,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `netlify.toml`: geen build bij commits met alleen documentatie. Vergelijkt met de laatst gebouwde commit én met de vorige commit, zodat een release niet ongemerkt wordt overgeslagen. Alleen `.md` in de root telt als documentatie: de handleidingteksten staan in de Studio en worden dus wel gebouwd.
 
 ### Onderhoud
+- `netlify.toml`: Netlify bouwt met `npm ci`, zodat de serverfunctie precies de versies uit de lockfile gebruikt.
 - `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, Sanity, minor/patch). `.github/renovate.json` (overblijfsel uit de Sanity-template, Renovate-app niet geïnstalleerd) verwijderd.
 
 ### Verwijderd
