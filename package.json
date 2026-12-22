@@ -32,7 +32,7 @@
     "get-video-id": "^4.1.7",
     "groq": "^6.18.0",
     "marked": "^18.4.0",
-    "nanoid": "^5.1.16",
+    "nanoid": "^6.0.2",
     "prettier-plugin-astro": "^1.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
