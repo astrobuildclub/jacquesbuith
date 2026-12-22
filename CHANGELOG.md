@@ -7,6 +7,22 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+## [2026-12-22] (tweede release)
+
+### Gewijzigd
+- Deploy-workflow volgens `_standards/DEPLOY.md`: features via PR naar `staging` (branch deploy op `staging--jacquesbuith.netlify.app`), gebundelde releases naar `main`. Branch protection op `staging`.
+- `netlify.toml`: geen build bij commits met alleen documentatie. Vergelijkt met de laatst gebouwde commit én met de vorige commit, zodat een release niet ongemerkt wordt overgeslagen. Alleen `.md` in de root telt als documentatie: de handleidingteksten staan in de Studio en worden dus wel gebouwd.
+
+### Onderhoud
+- `netlify.toml`: Netlify bouwt met `npm ci`, zodat de serverfunctie precies de versies uit de lockfile gebruikt.
+- `.github/dependabot.yml`: wekelijkse updates naar `staging`, gegroepeerd (Astro, Sanity, minor/patch). `.github/renovate.json` (overblijfsel uit de Sanity-template, Renovate-app niet geïnstalleerd) verwijderd.
+
+### Verwijderd
+- Ongebruikte dependencies `zod` en `rimraf`.
+
+### Beveiliging
+- `npm audit fix` binnen de bestaande ranges: van 22 naar 4 hoge meldingen. Onder meer Astro 7.5.3, `@astrojs/netlify` 8.3.0, Sanity 6.28.2 en React 19.3.1 (`react` en `react-dom` samen, die moeten exact gelijk zijn). De 4 die overblijven zitten in geneste tooling (o.a. `@vercel/frameworks` via de Sanity-CLI), niet in de site.
+
 ## [2026-12-22]
 
 ### Toegevoegd
