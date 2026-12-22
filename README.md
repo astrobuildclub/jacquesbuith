@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Klant** | Jacques Buith (TODO: contactpersoon) |
-| **Bedrijf** | All This |
+| **Bedrijf** | MIERAS |
 | **Status** | Live op netlify.app (TODO: eigen domein) |
 | **SLA** | TODO |
 | **Live** | https://jacquesbuith.netlify.app |
 | **Netlify** | team All This, site `jacquesbuith` |
 | **CMS** | Sanity project `5j24etwc`, dataset `production`, Studio https://jacquesbuith.netlify.app/admin |
-| **Repo** | [github.com/astrobuildclub/jacquesbuith](https://github.com/astrobuildclub/jacquesbuith) |
+| **Repo** | [github.com/mieras/jacquesbuith](https://github.com/mieras/jacquesbuith) |
 | **Notion** | TODO |
 
 ## Stack
@@ -91,4 +91,4 @@ Features gaan via een PR naar `staging`. Naar `main` alleen gebundelde releases 
 
 ---
 
-Eigenaar: All This · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
+Eigenaar: MIERAS · Wat er gedaan is: zie [`CHANGELOG.md`](CHANGELOG.md) · Werkafspraken voor ontwikkelaars en AI-agents: [`AGENTS.md`](AGENTS.md)
