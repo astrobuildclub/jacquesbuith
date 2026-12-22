@@ -7,6 +7,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Onderhoud
+- Sass dempt deprecaties uit dependencies (`quietDeps`). De `if()`-waarschuwing komt uit `utopia-core-scss` 1.3.1, de laatste versie.
+
 ### Verwijderd
 - Ongebruikte dependencies `@astrojs/vercel` en `astro-sanity-picture`.
 

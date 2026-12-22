@@ -17,6 +17,16 @@ const {
 
 export default defineConfig({
   vite: {
+    css: {
+      preprocessorOptions: {
+        scss: {
+          // utopia-core-scss gebruikt nog de oude if(). Die waarschuwing
+          // komt uit een dependency; die van onze eigen stylesheets blijven.
+          // https://sass-lang.com/documentation/breaking-changes/if-function/
+          quietDeps: true,
+        },
+      },
+    },
     ssr: {
       noExternal: ['styled-components'],
     },
