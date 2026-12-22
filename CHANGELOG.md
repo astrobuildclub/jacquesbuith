@@ -7,8 +7,13 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Toegevoegd
+- Tabblad **Handleiding** in de Studio (`/admin/handleiding`): de handleiding voor deze site (`docs/handleiding.md`) met daaronder de algemene uitleg uit `_standards` (SANITY.md §7)
+
 ### Onderhoud
 - Sass dempt deprecaties uit dependencies (`quietDeps`). De `if()`-waarschuwing komt uit `utopia-core-scss` 1.3.1, de laatste versie.
+- `/admin` start weer in `npm run dev`: `@sanity/astro` dwong daar één versie van `@sanity/ui` af, terwijl de Studio v4 en Visual Editing v3 nodig heeft. De productiebuild had dit niet.
+- `vite` staat op 8.4.5 en `cross-spawn` op 7.1.2 (criticals in de dev-tooling).
 
 ### Verwijderd
 - Ongebruikte dependencies `@astrojs/vercel` en `astro-sanity-picture`.
@@ -18,11 +23,19 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - `styled-components` staat op 6.5.3, buiten de PostCSS-advisory.
 - Geneste `postcss` is via een override vastgezet op 8.5.29.
 - `astro-icon` staat op 1.2.0.
-- `@sanity/client` staat op 7.27.0 en `@sanity/astro` op 3.5.1. Visual Editing 5 hoort bij die integratie en eist React 19.2, dus React en de types zijn meegegaan.
-- Astro staat op 7.3.6, met `@astrojs/netlify` 8.2.7, `@astrojs/react` 7.0.1 en Vite 8.3.3. De criticals in Astro (waaronder de image-optimization-RCE) zijn pas gedicht vanaf 7.2.8. Node-minimum is 22.12.
+- `@sanity/client` staat op 7.27.0 en `@sanity/astro` op 3.5.1. `@sanity/visual-editing` staat als directe dependency op 5.7.3, voor de eigen `VisualEditing`-component. Visual Editing 5 hoort bij die integratie en eist React 19.2, dus React en de types zijn meegegaan.
+- Astro staat op 7.3.6, met `@astrojs/netlify` 8.2.7, `@astrojs/react` 7.0.1 en Vite 8.4.5. De criticals in Astro (waaronder de image-optimization-RCE) zijn pas gedicht vanaf 7.2.8. Node-minimum is 22.12.
 - `getStaticPaths` op `/post/[slug]` is weg. Astro 7 negeert die functie zolang de pagina niet prerendered, en prerender staat uit voor Visual Editing. De post wordt per request opgehaald.
 - Sanity staat op 6.18.0, met vision, groq, types en icons op dezelfde lijn, en `@sanity/preview-url-secret` op 4.1.5. `@sanity/ui` 4.3.3 staat zelf in de dependencies, zodat de Studio die versie krijgt en Visual Editing zijn eigen UI 3 houdt. Ongebruikte `sanity-plugin-iframe-pane` is weg. Iconen komen uit hun eigen subpath (`@sanity/icons/Cog` en zo), omdat v5 ze niet meer uit de root exporteert.
 - `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk.
+
+## [2026-10-07] (PR #6)
+
+### Opgelost
+- Presentation tool na navigatie: de adresbalk bleef op `/api/preview` staan, het documentpaneel toonde de vorige pagina en de Edit-toggle reageerde niet meer. Eigen `VisualEditing`-component (`src/components/VisualEditing.tsx`) met een history-adapter: elke pagina meldt zijn URL aan de Studio, en navigatie vanuit de Studio werkt.
+
+### Onderhoud
+- `@sanity/visual-editing` 2.15.4 als directe dependency (dezelfde versie die `@sanity/astro` 3.2 gebruikt). De lockfile werkt daarbij een paar Studio-dependencies bij binnen hun bestaande ranges (`motion`/`framer-motion` 12.43, `@sanity/ui` 2.16.29, `@floating-ui/*`).
 
 ## [2026-10-06] (PR #5)
 

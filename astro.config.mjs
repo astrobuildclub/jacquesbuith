@@ -15,8 +15,23 @@ const {
 } = loadEnv(import.meta.env.MODE, process.cwd(), "");
 
 
+// @sanity/astro dwingt in dev één versie van @sanity/ui af. De Studio draait op
+// v4 en Visual Editing op zijn eigen v3, dus dan start /admin niet. Zonder die
+// regel krijgt elk pakket zijn eigen versie, net als in de productiebuild.
+const eigenSanityUi = {
+  name: "eigen-sanity-ui",
+  apply: "serve",
+  enforce: "post",
+  config(config) {
+    if (config.resolve?.dedupe) {
+      config.resolve.dedupe = config.resolve.dedupe.filter((naam) => naam !== "@sanity/ui");
+    }
+  },
+};
+
 export default defineConfig({
   vite: {
+    plugins: [eigenSanityUi],
     css: {
       preprocessorOptions: {
         scss: {
