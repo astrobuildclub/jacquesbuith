@@ -4,7 +4,7 @@ Instructies voor AI-agents (Claude Code, Cursor, Codex) en ontwikkelaars die aan
 Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 
 ## Project
-- Klant: Jacques Buith · Bedrijf: All This · SLA: TODO
+- Klant: Jacques Buith · Bedrijf: MIERAS · SLA: TODO
 - Stack: Astro 7, Sanity 6 (Studio op `/admin`), React 19, Netlify SSR, Node 22 (zie `.nvmrc`)
 
 ## Werkwijze
