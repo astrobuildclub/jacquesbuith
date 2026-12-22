@@ -10,6 +10,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 ### Gewijzigd
 - Repo verhuisd van `astrobuildclub` naar `mieras`. README, AGENTS en de pakketnaam zijn bijgewerkt.
 
+### Beveiliging
+- Nieuw Sanity-leestoken `Visual Editing (Netlify)` in Netlify en lokaal. `.env.example` noemt de naam en de instellingen.
+
 ## [2026-12-22] (tweede release)
 
 ### Gewijzigd
