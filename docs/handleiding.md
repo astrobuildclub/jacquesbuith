@@ -8,7 +8,7 @@ Hier beheer je de site van Jacques Buith: de homepage, de About-pagina en de pos
 |---|---|
 | **Studio** | `jacquesbuith.netlify.app/admin` |
 
-Log steeds in op dezelfde manier als waarmee je de uitnodiging hebt geaccepteerd. Geen toegang? Vraag je contactpersoon bij All This om je toe te voegen.
+Log steeds in op dezelfde manier als waarmee je de uitnodiging hebt geaccepteerd. Geen toegang? Vraag je contactpersoon bij MIERAS om je toe te voegen.
 
 ## Waar staat wat
 
@@ -59,4 +59,4 @@ Met de puntjes naast een blok verplaats, dupliceer of verwijder je het. Slepen k
 
 ## Vragen
 
-Neem contact op met je contactpersoon bij All This.
+Neem contact op met je contactpersoon bij MIERAS.

@@ -7,6 +7,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Gewijzigd
+- Footer en handleiding noemen MIERAS in plaats van All This. De footer linkt naar https://mieras.xyz/.
+
 ## [2026-12-22] (derde release)
 
 ### Gewijzigd
