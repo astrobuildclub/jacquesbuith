@@ -27,7 +27,7 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 - Astro staat op 7.3.6, met `@astrojs/netlify` 8.2.7, `@astrojs/react` 7.0.1 en Vite 8.4.5. De criticals in Astro (waaronder de image-optimization-RCE) zijn pas gedicht vanaf 7.2.8. Node-minimum is 22.12.
 - `getStaticPaths` op `/post/[slug]` is weg. Astro 7 negeert die functie zolang de pagina niet prerendered, en prerender staat uit voor Visual Editing. De post wordt per request opgehaald.
 - Sanity staat op 6.18.0, met vision, groq, types en icons op dezelfde lijn, en `@sanity/preview-url-secret` op 4.1.5. `@sanity/ui` 4.3.3 staat zelf in de dependencies, zodat de Studio die versie krijgt en Visual Editing zijn eigen UI 3 houdt. Ongebruikte `sanity-plugin-iframe-pane` is weg. Iconen komen uit hun eigen subpath (`@sanity/icons/Cog` en zo), omdat v5 ze niet meer uit de root exporteert.
-- `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk.
+- `swiper` staat op 12.2.0. De prototype-pollution-advisory gold tot 12.1.1. De slider-API (modules, fade, autoplay) blijft gelijk. De pijlen zijn in v12 een SVG in plaats van een icoonfont; `SwiperJS.astro` geeft ze hun maat en randafstand van 10px terug.
 
 ## [2026-10-07] (PR #6)
 
