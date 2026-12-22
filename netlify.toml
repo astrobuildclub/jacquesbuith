@@ -1,3 +1,9 @@
+[build]
+  # exit 0 = build overslaan: alleen .md in de root, .github/ of .vscode/ gewijzigd
+  # Andere .md wel bouwen: docs/handleiding.md en algemeen.md staan in de Studio.
+  # Beide vergelijkingen zijn nodig, zie _standards/DEPLOY.md → Builds overslaan.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude,glob)*.md' ':(exclude).github/' ':(exclude).vscode/' && git diff --quiet HEAD^ HEAD -- . ':(exclude,glob)*.md' ':(exclude).github/' ':(exclude).vscode/'"
+
 [build.environment]
   NODE_VERSION = "22"
 
