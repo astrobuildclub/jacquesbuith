@@ -16,7 +16,7 @@
 
 ## Stack
 
-- Astro 5 · Sanity 4 (Studio in de site op `/admin`) · Node 22 (`.nvmrc`) · SSR (`output: 'server'`, `@astrojs/netlify`)
+- Astro 7 · Sanity 6 (Studio in de site op `/admin`) · React 19 · Node 22 (`.nvmrc`, minimaal 22.12) · SSR (`output: 'server'`, `@astrojs/netlify`)
 - Styling: SCSS met `utopia-core-scss` (fluid type en space) · Fonts: Inter, PT Serif, IBM Plex Mono (Google Fonts)
 - Slider: Swiper · Animatie: geen
 - Consent: geen · Hosting: Netlify
@@ -81,7 +81,6 @@ sanity.config.ts     Studio-config (structure, vision, presentation)
 
 - `og:url` valt terug op `https://mier.as/…` omdat `site` niet in `astro.config.mjs` staat.
 - Zonder `SANITY_API_READ_TOKEN` op Netlify werkt Visual Editing niet.
-- `@astrojs/vercel` staat nog in de dependencies maar wordt niet gebruikt.
 
 ---
 
