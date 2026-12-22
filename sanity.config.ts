@@ -24,7 +24,7 @@ import { structureTool } from 'sanity/structure'
 import { presentationTool } from 'sanity/presentation'
 import { schemaTypes } from "./schema";
 import { resolve } from "./src/utils/resolve";
-import { CogIcon } from "@sanity/icons";
+import { CogIcon } from "@sanity/icons/Cog";
 // Tabblad Handleiding (_standards/SANITY.md §7): eerst de tekst voor deze site, dan de algemene uitleg.
 import { handleiding } from "./src/lib/sanity/handleiding/handleiding";
 import algemeen from "./src/lib/sanity/handleiding/algemeen.md?raw";
