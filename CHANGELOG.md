@@ -7,6 +7,8 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+## [2026-12-22]
+
 ### Toegevoegd
 - Tabblad **Handleiding** in de Studio (`/admin/handleiding`): de handleiding voor deze site (`docs/handleiding.md`) met daaronder de algemene uitleg uit `_standards` (SANITY.md §7)
 
