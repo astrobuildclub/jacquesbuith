@@ -1,5 +1,5 @@
 import {defineType} from 'sanity';
-import {CogIcon} from '@sanity/icons'
+import {CogIcon} from '@sanity/icons/Cog'
 
 export default defineType({
   name: 'siteSettings',

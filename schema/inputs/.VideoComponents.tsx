@@ -4,7 +4,7 @@ import getVideoId from 'get-video-id';
 import { withDocument } from "part:@sanity/form-builder";
 import { nanoid } from "nanoid";
 import { TextInput, Stack, Button } from "@sanity/ui";
-import { AddIcon } from "@sanity/icons";
+import { AddIcon } from "@sanity/icons/Add";
 
 const VideoIdFieldComponent = (props, ref) => {
   const { onChange, value } = props;

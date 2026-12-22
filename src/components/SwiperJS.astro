@@ -53,6 +53,7 @@ const slidesArray = Array.isArray(slides) ? slides : [];
 
 <style>
   .swiper-body {
+    --swiper-navigation-sides-offset: 10px;
     top: 0;
     left: 0;
     width: 100%;
@@ -68,9 +69,14 @@ const slidesArray = Array.isArray(slides) ? slides : [];
     /* opacity: 0.2; */
   }
 
-  .swiper-button::after {
-    font-size: var(--fontsize-0);
-    font-weight: 600;
+  /* Swiper 12 zet een SVG in de knop die op 100% schaalt. Door de padding blijft
+     daar geen ruimte voor over, dus de pijl krijgt een eigen maat. */
+  .swiper-button :global(.swiper-navigation-icon) {
+    flex-shrink: 0;
+    width: auto;
+    max-width: none;
+    aspect-ratio: 11 / 20;
+    height: var(--fontsize-0);
   }
 
   .overlay {
