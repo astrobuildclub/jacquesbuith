@@ -1,10 +1,12 @@
 // load-query.ts
 // Volgens officiële Sanity Astro guide: https://www.sanity.io/docs/developer-guides/sanity-astro-blog
 import { type QueryParams } from "sanity";
+import { getSecret } from "astro:env/server";
 import { sanityClient } from "sanity:client";
 import { isVisualEditing } from "./visual-editing";
 
-const token = import.meta.env.SANITY_API_READ_TOKEN;
+// Niet via import.meta.env: dan komt de waarde in de serverbundel.
+const token = getSecret("SANITY_API_READ_TOKEN");
 
 export async function loadQuery<QueryResponse>({
   query,

@@ -7,6 +7,9 @@ Categorieën: **Toegevoegd**, **Gewijzigd**, **Opgelost**, **Verwijderd**, **Bev
 
 ## [Unreleased]
 
+### Beveiliging
+- `SANITY_API_READ_TOKEN` wordt pas op de server uitgelezen (`getSecret()` uit `astro:env/server`), zodat de waarde niet meer in de serverbundel staat.
+
 ## [2026-12-22] (derde release)
 
 ### Gewijzigd
