@@ -30,7 +30,7 @@
     "autoprefixer": "^10.4.22",
     "debug": "^4.4.3",
     "get-video-id": "^4.1.7",
-    "groq": "^6.18.0",
+    "groq": "^7.1.0",
     "marked": "^18.4.0",
     "nanoid": "^5.1.16",
     "prettier-plugin-astro": "^1.1.0",
